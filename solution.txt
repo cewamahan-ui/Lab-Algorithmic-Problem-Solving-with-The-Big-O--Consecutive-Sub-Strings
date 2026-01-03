@@ -1,0 +1,10 @@
+Create an empty list called result
+
+FOR each position i in the string (starting from 0)
+    Create an empty string called currentSubstring
+
+    FOR each position j starting at i and moving to the end of the string
+        Add the character at position j to currentSubstring
+        Add currentSubstring to result
+
+RETURN result
